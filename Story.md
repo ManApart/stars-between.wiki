@@ -1,0 +1,3 @@
+# Story
+
+We now know that the sun is going to go super nova and end all life in the solar system in X years. Fortunately the break through in jump drives mean we have the means to travel to new homes, if we can only find them before it's too late. As CEO of Starflight, one of the top ship building and space exploration companies, the world is literally depending on you to find a future home for humanity.
